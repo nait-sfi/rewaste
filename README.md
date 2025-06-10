@@ -1,12 +1,51 @@
-# React + Vite
+# ReWaste Skip Selector Challenge
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+This project is a redesign of the "Choose Your Skip Size" page for WeWantWaste. It provides a modern, responsive UI for users to select the appropriate skip size for their waste collection needs.
 
-Currently, two official plugins are available:
+## Features
+- **Responsive Design**: Fully responsive layout works seamlessly on mobile, tablet, and desktop devices
+- **Real API Integration**: Fetches skip data from the official API
+- **Interactive Selection**: Visual feedback when selecting different skip options
+- **Detailed Information**: Each skip card displays comprehensive information including:
+  - Size in yards and bin bag equivalents
+  - Hire period details
+  - Placement restrictions (road vs. private property)
+  - Heavy waste acceptance
+  - Complete pricing with VAT calculation
+- **Selection Summary**: Clear summary of the selected skip with key details
+- **Loading States**: Elegant loading state while data is being fetched
+- **Error Handling**: Graceful error handling with fallback to sample data
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technical Implementation
+- Built with React and Vite for optimal performance
+- Styled using Tailwind CSS for consistent, responsive design
+- Uses Lucide React for high-quality SVG icons
+- Implements modern React patterns including hooks and functional components
+- Follows accessibility best practices
 
-## Expanding the ESLint configuration
+## Development Approach
+1. **Component Architecture**: Created a modular component structure for maintainability
+2. **API Integration**: Implemented fetch with proper error handling and loading states
+3. **Responsive Design**: Used Tailwind's responsive utilities to ensure the design works on all screen sizes
+4. **Visual Enhancements**: Added subtle animations and transitions for a polished user experience
+5. **Fallback Mechanism**: Included sample data as a fallback if the API is unavailable
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Running the Project
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## Future Improvements
+- Add filter options for specific skip requirements
+- Implement address validation and postcode lookup
+- Add skip availability calendar
+- Improve accessibility features
+- Add unit and integration tests
